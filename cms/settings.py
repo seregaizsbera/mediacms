@@ -365,8 +365,8 @@ if not os.path.exists(LOGS_DIR):
     except PermissionError:
         pass
 
-if not os.path.isfile(error_filename):
-    open(error_filename, 'a').close()
+#if not os.path.isfile(error_filename):
+#    open(error_filename, 'a').close()
 
 LOGGING = {
     "version": 1,
