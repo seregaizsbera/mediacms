@@ -75,19 +75,6 @@ function optionsItems(userCan, mediaData, allowDownload, downloadLink, mediaRepo
           },
         });
       }
-    } else {
-      items.push({
-        itemType: 'open-subpage',
-        text: 'Download',
-        icon: 'arrow_downward',
-        itemAttr: {
-          className: 'visible-only-in-small',
-        },
-        buttonAttr: {
-          className: 'change-page',
-          'data-page-id': 'videoDownloadOptions',
-        },
-      });
     }
   }
 

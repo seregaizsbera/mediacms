@@ -12,25 +12,25 @@
 
 <script type="application/ld+json">
 {
-	"@context": "https://schema.org",
-	"@type": "BreadcrumbList",
-	"itemListElement": [{
-		"@type": "ListItem",
-		"position": 1,
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
         "name": "{{PORTAL_NAME}}",
         "item": {
-			"@type": "WebPage",
-	        "@id": "{{FRONTEND_HOST}}"
-	    }
+            "@type": "WebPage",
+            "@id": "{{FRONTEND_HOST}}"
+        }
     },
     {
-		"@type": "ListItem",
-		"position": 2,
+        "@type": "ListItem",
+        "position": 2,
         "name": "About",
         "item": {
-			"@type": "AboutPage",
-	        "@id": "{{FRONTEND_HOST}}/about"
-	    }
+            "@type": "AboutPage",
+            "@id": "{{FRONTEND_HOST}}/about"
+        }
     }]
 }
 </script>
@@ -39,9 +39,21 @@
 
 {% block innercontent %}
 <div class="custom-page-wrapper">
-	<h2>About</h2>
-	<hr/>
-	
-    <p><a href="https://mediacms.io">MediaCMS</a> is a modern, fully featured open source video and media CMS. It is developed to meet the needs of modern web platforms for viewing and sharing media.</p>
+    <h2>About</h2>
+    <hr/>
+    <p>
+        На данном видео-сервере выкладываются видеозаписи различных мероприятий сообщества разработчиков бэкенда, а также другие
+        видеоматериалы, представляющие интерес для рарзработчиков.
+    </p>
+    <p>
+        Все видео открыты для просмотра всем пользователям среды разработки R&D, но чтобы оставлять под видео комментарии, нужно залогиниться.
+        При первом входе необходимо нажать <a href="https://video.dev.gazprombank.ru/accounts/password/reset/">Forgot Password</a>, указать свой адрес эл. почты,
+        и пройти по ссылке, которая придет на эту почту с адреса video@gpbdev.ru.
+    </p>
+    <p>
+        По вопросам, связанным с работой портала, обращайтесь в дискорд <a href="https://discord.gpbdev.ru">https://discord.gpbdev.ru</a>, в канал #backend-develop.
+    </p>
+    <p>Старый видео-сервер работает по адресу <a href="https://video2.dev.gazprombank.ru">https://video2.dev.gazprombank.ru</a>.</p>
+    <hr/>
 </div>
 {% endblock %}

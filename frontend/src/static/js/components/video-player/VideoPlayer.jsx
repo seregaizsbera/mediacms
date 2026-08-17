@@ -165,7 +165,7 @@ export function VideoPlayer(props) {
         theSelectedPlaybackSpeed: playerStates.videoPlaybackSpeed || 1,
       },
       props.info,
-      [0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2],
+      [0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 3, 4],
       onPlayerStateUpdate,
       onClickNext,
       onClickPrevious
@@ -197,6 +197,8 @@ export function VideoPlayer(props) {
       const paramT = Number(urlParams.get('t'));
       const timestamp = !isNaN(paramT) ? paramT : 0;
       player.player.currentTime(timestamp);
+      // This is a really hacky way to work around a race condition within Video.js where it thinks it was ready in currentTime() but it actually wasn't so it clears this value:
+      player.player.cache_.initTime = timestamp;
     });
 
     return () => {
